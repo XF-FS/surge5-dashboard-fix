@@ -1,0 +1,7 @@
+.DS_Store
+*.app/
+*.framework/
+*.zip
+*.dmg
+*.pkg
+*.dylib
